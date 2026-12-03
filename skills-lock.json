@@ -1,12 +1,82 @@
 {
-  "version": 2,
   "skills": {
-    "course-coach": {
+    "agent-usage-analytics": {
+      "commit": "150d8555152e9d8b2ee02e4360d5e79cee495a8f",
+      "computedHash": "bd64816ba4983233bf1fc88ba626fdfce3ceb6258f9ec23b58f22405837ada3d",
+      "skillPath": "skills/agent-usage-analytics/SKILL.md",
       "source": "EdukeyTeam/agent-toolbox",
-      "commit": "0e8b1a7d7e26dab61e3973a07882999eb3f890b8",
-      "sourceType": "github",
+      "sourceType": "github"
+    },
+    "atlassian-onprem-safe": {
+      "commit": "150d8555152e9d8b2ee02e4360d5e79cee495a8f",
+      "computedHash": "5b697b6f252a7eb535480c01212a7c9abce8f9030393e0053f7bd0e99b5a0785",
+      "skillPath": "skills/atlassian-onprem-safe/SKILL.md",
+      "source": "EdukeyTeam/agent-toolbox",
+      "sourceType": "github"
+    },
+    "cloudflare-safe": {
+      "commit": "150d8555152e9d8b2ee02e4360d5e79cee495a8f",
+      "computedHash": "08648a510da05a11e7fc660d4e3bee558e54958e2ce0da54c8ada4d55fe76060",
+      "skillPath": "skills/cloudflare-safe/SKILL.md",
+      "source": "EdukeyTeam/agent-toolbox",
+      "sourceType": "github"
+    },
+    "course-coach": {
+      "commit": "150d8555152e9d8b2ee02e4360d5e79cee495a8f",
+      "computedHash": "5b1b4c8b7cff6368e6ca133065a965ba77a91b395c8e8b2cf5fe417036f85f1e",
       "skillPath": "skills/course-coach/SKILL.md",
-      "computedHash": "36d4e9f002a4398f01adf771baf852a708d20a4135d90ff1d6284f61ee5d4bc4"
+      "source": "EdukeyTeam/agent-toolbox",
+      "sourceType": "github"
+    },
+    "create-design-system": {
+      "commit": "150d8555152e9d8b2ee02e4360d5e79cee495a8f",
+      "computedHash": "642e736e8aa41496868b000230f80d842102ac66d91c5083f6f9607d5322b2c3",
+      "skillPath": "skills/create-design-system/SKILL.md",
+      "source": "EdukeyTeam/agent-toolbox",
+      "sourceType": "github"
+    },
+    "legacy-codebase-workflows": {
+      "commit": "150d8555152e9d8b2ee02e4360d5e79cee495a8f",
+      "computedHash": "fe3d2be078bc51545ef89d11417f5178b8a087311442fc4be8960ba0d72a8a9f",
+      "skillPath": "skills/legacy-codebase-workflows/SKILL.md",
+      "source": "EdukeyTeam/agent-toolbox",
+      "sourceType": "github"
+    },
+    "respond-to-code-review": {
+      "commit": "150d8555152e9d8b2ee02e4360d5e79cee495a8f",
+      "computedHash": "16b3a31e0db69b1e67bbfaf4e000ae8fd76c1b84580fe4c6ba539c4c36b65d97",
+      "skillPath": "skills/respond-to-code-review/SKILL.md",
+      "source": "EdukeyTeam/agent-toolbox",
+      "sourceType": "github"
+    },
+    "web-performance-audit": {
+      "commit": "150d8555152e9d8b2ee02e4360d5e79cee495a8f",
+      "computedHash": "584afa351cfbcd6d1c17c9c8197bf26d91101d8a07e4c4a821d06959a1065b6d",
+      "skillPath": "skills/web-performance-audit/SKILL.md",
+      "source": "EdukeyTeam/agent-toolbox",
+      "sourceType": "github"
+    },
+    "write-adr": {
+      "commit": "150d8555152e9d8b2ee02e4360d5e79cee495a8f",
+      "computedHash": "179c95bdbfc9aa4f704c3a2a46047c620c6ca60f8bbc5503bab7bbe1bb97c5e3",
+      "skillPath": "skills/write-adr/SKILL.md",
+      "source": "EdukeyTeam/agent-toolbox",
+      "sourceType": "github"
+    },
+    "write-agents-md": {
+      "commit": "150d8555152e9d8b2ee02e4360d5e79cee495a8f",
+      "computedHash": "8f194d505402dea7a347c011cf6b65d372be686a57fe262455ac030bf25751ea",
+      "skillPath": "skills/write-agents-md/SKILL.md",
+      "source": "EdukeyTeam/agent-toolbox",
+      "sourceType": "github"
+    },
+    "write-prd": {
+      "commit": "150d8555152e9d8b2ee02e4360d5e79cee495a8f",
+      "computedHash": "48a68444620ac3da7b7882ce1ae8c38eb35e1ee2d5de5e76066d8b6a4c1e981d",
+      "skillPath": "skills/write-prd/SKILL.md",
+      "source": "EdukeyTeam/agent-toolbox",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
